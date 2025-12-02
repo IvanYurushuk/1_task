@@ -1,0 +1,20 @@
+ 118  git clone https://github.com/IvanYurushuk/1_task
+  119  cd 1_task
+  120  git checkout -b ahror
+  121  cd users/ahror
+  122  mkdir users/ahror
+  123  cd users/ahror
+  124  nano readme.md
+  125  git add readme.md
+  126  git commit -m "добавил тг в формате HTML"
+  127  ls
+  128  ..
+  129  cd ..
+  130  ls
+  131  cd ..
+  132  ls
+  133  nano readme.md
+  134  git add *
+  135  git commit -m "редактировал общий файл"
+  136  ls
+  137  nano readme.md
